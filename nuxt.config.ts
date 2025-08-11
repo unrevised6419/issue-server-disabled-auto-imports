@@ -5,5 +5,9 @@ export default defineNuxtConfig({
 
   typescript: {
     typeCheck: 'build'
+  },
+
+  imports: {
+    autoImport: false
   }
 })
